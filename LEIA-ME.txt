@@ -1,30 +1,43 @@
-SELLER PRO MAGIA SHOP — VERSÃO 6.1
+SELLER PRO MAGIA SHOP — VERSÃO 7.0
 
-COMO ATUALIZAR O GITHUB (repositório seller-pro-magia-shop):
-1. ANTES DE TUDO: abra a versão atual do aplicativo e use o botão de backup, se houver. Guarde os dados importantes.
-2. Entre em https://github.com/suportemagiashopp-code/seller-pro-magia-shop
-3. Envie os CINCO arquivos desta pasta para a RAIZ do repositório (branch main):
-   index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png.
-4. No GitHub, confirme a SUBSTITUIÇÃO dos arquivos existentes com os mesmos nomes e faça o commit.
-5. Aguarde a publicação no GitHub Pages.
-6. Abra https://suportemagiashopp-code.github.io/seller-pro-magia-shop/ e atualize a página.
-7. Se o aplicativo instalado mostrar versão antiga, feche e reabra; se necessário, limpe o cache do site com cuidado (isso pode apagar dados locais!).
+O QUE MUDOU
+- Um único cadastro de produto agora guarda simulações separadas para TikTok Shop, Mercado Livre e Shopee.
+- A Calculadora mostra preço, taxas, lucro, margem e líquido de cada canal lado a lado.
+- Mercado Livre tem campos próprios: anúncio Clássico/Premium, categoria, tarifa da categoria, custo de envio do vendedor, custo fixo, Mercado Ads, impostos, embalagem e outros custos.
+- Shopee usa faixas de comissão por preço e permite informar adicional por item, ADS, impostos, embalagem, frete e outros custos.
+- Produtos antigos são migrados automaticamente. Os canais que ainda não existiam são criados como estimativas iniciais com o mesmo preço e ficam marcados como “revisar”.
+- Estimativas para revisar não entram no lucro médio do Dashboard nem são escolhidas como melhor canal enquanto houver um canal já revisado.
+- Dashboard, Produtos, Análises, Kits e Financeiro podem ser filtrados ou calculados por marketplace.
+- O cadastro aceita quantidade comprada, valor total pago e frete da compra, calculando o custo unitário automaticamente.
+- Também foram adicionados peso e medidas do produto embalado, importantes para conferir o envio no Mercado Livre.
 
-FUNCIONALIDADES:
-- Calculadora em tempo real: custo, venda, resultados, taxas discriminadas e dados complementares.
-- Taxas por faixa de preço configuráveis, SFP opcional, afiliado 5%, ADS 3,5%, lucro mínimo R$ 7.
-- Produtos, listas, etiquetas, fornecedores e catálogos.
-- Análise manual de concorrentes, demanda e qualidade com limiares editáveis.
-- Comparativo de preços: média, menor/maior preço e diferenças em reais e porcentagem.
-- Edição de produto atualiza o cadastro existente, sem duplicar.
-- Montador de Kits para TikTok Shop: até 5 custos manuais, custos adicionais, preço recomendado por lucro/margem ou análise de preço informado.
-- Financeiro: caixas/unidades, investimento, lucro potencial, orçamento disponível, saldo e impressão em PDF.
-- Dashboard, tema claro/escuro, backup e restauração em JSON.
-- Ícone aprovado de calculadora no cabeçalho, navegador e PWA.
+ANTES DE ATUALIZAR
+1. Abra a versão atual do aplicativo.
+2. Vá em Configurações e clique em “Baixar backup JSON”.
+3. Guarde esse backup. Ele é a sua segurança caso algo saia errado.
 
-IMPORTANTE:
-- Os dados ficam no navegador/dispositivo; NÃO há sincronização automática entre computador e celular.
-- Taxas TikTok são hipóteses configuráveis e devem ser conferidas na Central do Vendedor.
-- O lucro financeiro é uma projeção baseada nos parâmetros da simulação.
-- A exportação PDF usa a janela de impressão do navegador: escolha "Salvar como PDF".
-- Esta atualização não modifica o seu repositório automaticamente.
+COMO ATUALIZAR NO GITHUB PAGES
+1. Entre no repositório seller-pro-magia-shop.
+2. Envie para a raiz do repositório, substituindo os arquivos existentes:
+   index.html, manifest.webmanifest, sw.js, icon-192.png e icon-512.png.
+3. Confirme o commit e aguarde a publicação do GitHub Pages.
+4. Abra o endereço habitual do aplicativo e atualize a página.
+5. Como o endereço continua o mesmo, os dados salvos no navegador devem ser mantidos e migrados para a v7.0.
+6. Se os produtos não aparecerem, NÃO limpe os dados do navegador. Vá em Configurações e importe o backup JSON baixado antes da atualização.
+
+COMO ABRIR NO COMPUTADOR
+- Extraia o ZIP e abra index.html, ou use ABRIR-SELLER-PRO.bat.
+- Atenção: abrir o arquivo local usa outro armazenamento do navegador. Nesse caso, importe seu backup JSON em Configurações para trazer os produtos.
+
+REVISÃO DOS PRODUTOS ANTIGOS
+1. Abra Produtos e clique em Editar.
+2. Confira o preço de cada marketplace.
+3. No Mercado Livre, informe categoria, tarifa exata mostrada na sua conta e custo de envio do vendedor.
+4. Confira ADS, impostos, embalagem e outros custos.
+5. Salve. A marca “revisar” sai das simulações preenchidas nessa edição.
+
+IMPORTANTE
+- As tarifas são estimativas configuráveis. Confira sempre a Central do Vendedor e o extrato de cada marketplace.
+- No Mercado Livre, a tarifa muda conforme categoria e tipo de anúncio; o envio muda conforme preço, peso, medidas, reputação e forma de envio.
+- Os dados continuam salvos somente no navegador/dispositivo. Não há sincronização automática entre computador e celular.
+- Faça backup JSON regularmente.
