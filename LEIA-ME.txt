@@ -1,4 +1,4 @@
-SELLER PRO MAGIA SHOP — VERSÃO 7.1
+SELLER PRO MAGIA SHOP — VERSÃO 7.2
 
 O QUE MUDOU
 - Um único cadastro de produto agora guarda simulações separadas para TikTok Shop, Mercado Livre e Shopee.
@@ -9,6 +9,7 @@ O QUE MUDOU
 - Estimativas para revisar não entram no lucro médio do Dashboard nem são escolhidas como melhor canal enquanto houver um canal já revisado.
 - Dashboard, Produtos, Análises, Kits e Financeiro podem ser filtrados ou calculados por marketplace.
 - Em Configurações, selecione TikTok Shop, Mercado Livre, Shopee ou Geral para ver e editar somente as taxas daquele canal.
+- Nova tela Vendas: registre as vendas reais de cada marketplace com tarifas, envio, líquido a receber e status.
 - O cadastro aceita quantidade comprada, valor total pago e frete da compra, calculando o custo unitário automaticamente.
 - Também foram adicionados peso e medidas do produto embalado, importantes para conferir o envio no Mercado Livre.
 
@@ -23,7 +24,7 @@ COMO ATUALIZAR NO GITHUB PAGES
    index.html, manifest.webmanifest, sw.js, icon-192.png e icon-512.png.
 3. Confirme o commit e aguarde a publicação do GitHub Pages.
 4. Abra o endereço habitual do aplicativo e atualize a página.
-5. Como o endereço continua o mesmo, os dados salvos no navegador devem ser mantidos e migrados para a v7.1.
+5. Como o endereço continua o mesmo, os dados salvos no navegador devem ser mantidos e migrados para a v7.2.
 6. Se os produtos não aparecerem, NÃO limpe os dados do navegador. Vá em Configurações e importe o backup JSON baixado antes da atualização.
 
 COMO ABRIR NO COMPUTADOR
