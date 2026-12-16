@@ -1,4 +1,10 @@
-SELLER PRO MAGIA SHOP — VERSÃO 7.2
+SELLER PRO MAGIA SHOP — VERSÃO 7.3
+
+O QUE MUDOU NA 7.3
+- Dashboard novo: quantidade de vendas, unidades, faturamento bruto, líquido, tarifas+envio, vendas por marketplace, últimas vendas e produtos por lucro.
+- Calculadora reorganizada: parâmetros separados em caixas por plataforma e detalhamento das taxas do TikTok Shop, Mercado Livre e Shopee lado a lado.
+- Montador de Kits mostra resultado e taxas dos três marketplaces ao mesmo tempo.
+- Análises: ofertas concorrentes separadas por marketplace, com nome da loja/anúncio.
 
 O QUE MUDOU
 - Um único cadastro de produto agora guarda simulações separadas para TikTok Shop, Mercado Livre e Shopee.
